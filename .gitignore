@@ -1,0 +1,1 @@
+# Ignore dependencies\n/backend/node_modules\n/frontend/node_modules\n# Ignore environment files\n/backend/.env\n/frontend/.env\n# OS files\n.DS_Store\n
